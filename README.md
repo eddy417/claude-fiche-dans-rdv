@@ -30,7 +30,7 @@ Un exemple est dans [modele/exemple-rdv.md](modele/exemple-rdv.md).
 2. Copiez-collez ce message et envoyez-le :
 
 ```
-Installe La fiche du bien dans vos RDV depuis https://github.com/eddy417/claude-fiche-dans-rdv : lis le fichier https://raw.githubusercontent.com/eddy417/claude-fiche-dans-rdv/main/INSTALL.md et suis ses étapes.
+Installe la Fiche du bien dans vos RDV depuis https://github.com/eddy417/claude-fiche-dans-rdv : lis le fichier https://raw.githubusercontent.com/eddy417/claude-fiche-dans-rdv/main/INSTALL.md et suis ses étapes.
 ```
 
 3. Répondez aux questions de Claude, une par une : comment vous nommez vos RDV, quel agenda, l'heure du passage du soir…

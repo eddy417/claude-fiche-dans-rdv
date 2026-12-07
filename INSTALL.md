@@ -102,6 +102,8 @@ Demande-lui ce qu'il veut changer (une ligne en plus, un type de RDV oublié). C
 
 ## Étape 6 : créer la tâche planifiée
 
+Cet outil a besoin d'une tâche récurrente : les RDV du lendemain se préparent chaque soir. Avant de la créer, regarde dans ses tâches planifiées (**Cowork → Planifiés**) s'il en existe déjà une pour cet outil, par exemple après une réinstallation : si oui, mets-la à jour au lieu d'en créer une deuxième.
+
 Crée une tâche planifiée avec ton outil de planification. Si tu n'en as pas, guide-le dans l'app : **Cowork → Planifiés → Nouvelle tâche**, ou la commande `/schedule`.
 
 - **Nom :** Prépa des RDV de demain
